@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Portfólio de José Ricardo Teixeira — Desenvolvedor e entusiasta de Ciência de Dados, IA e desenvolvimento web." />
+  <title>Portfólio | José Ricardo Teixeira</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+
+      <nav class="topnav" id="navigation" aria-label="Navegação principal">
+        <a class="nav-link" href="#inicio">Início</a>
+        <a class="nav-link" href="#sobre">Sobre</a>
+        <a class="nav-link" href="#habilidades">Habilidades</a>
+        <a class="nav-link" href="#projetos">Projetos</a>
+        <a class="nav-link" href="#formacao">Formação</a>
+        <a class="nav-link" href="#contato">Contato</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button class="icon-button" id="theme-toggle" type="button" aria-label="Ativar tema escuro">
+          <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path
+              d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41">
+            </path>
+          </svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"></path>
+          </svg>
+        </button>
+        <button class="menu-button" id="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">
+          <span></span><span></span><span></span>
+          <span class="sr-only">Abrir menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero section" id="inicio">
+      <div class="hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Olá, eu sou</p>
+          <h1 data-name>José Ricardo</h1>
+          <p class="hero-role" data-role>Desenvolvedor Full Stack | Ciência de Dados</p>
+          <p class="hero-copy" data-intro>
+            Transformo dados e ideias em soluções digitais — de aplicações web a modelos de inteligência artificial.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projetos">Ver projetos <span aria-hidden="true">→</span></a>
+            <a class="button button-secondary" data-email-link href="mailto:josericardo.barras18@gmail.com">Entrar em
+              contato</a>
+          </div>
+        </div>
+
+        <aside class="hero-side">
+          <div class="fact">
+            <span class="fact-icon" aria-hidden="true">⌖</span>
+            <div><small>Localização</small><strong data-location>Fortaleza – CE</strong></div>
+          </div>
+          <div class="fact">
+            <span class="fact-icon" aria-hidden="true">◷</span>
+            <div><small>Idiomas</small><strong data-languages>Português · Inglês (básico)</strong></div>
+          </div>
+          <div class="fact">
+            <span class="fact-icon" aria-hidden="true">◎</span>
+            <div><small>Foco atual</small><strong data-interests>Desenvolvimento Web · Dados & IA</strong></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="sobre">
+      <div class="section-heading">
+        <span class="section-icon" aria-hidden="true">☺</span>
+        <div>
+          <p class="eyebrow">Um pouco sobre mim</p>
+          <h2>Sobre mim</h2>
+        </div>
+      </div>
+
+      <article class="card about-card">
+        <p data-about>
+          Desenvolvedor em formação contínua, com conhecimentos em Python, JavaScript, React, SQL e desenvolvimento web.
+          Uno minha base em Análise e Desenvolvimento de Sistemas ao aprofundamento em Ciência de Dados, Inteligência
+          Artificial e desenvolvimento Full Stack.
+        </p>
+        <div class="callout">
+          <span aria-hidden="true">💡</span>
+          <p>Atualmente, amplio meus conhecimentos em duas frentes complementares: Ciência de Dados, Aprendizado de
+            Máquina e Inteligência Artificial, na pós-graduação; e desenvolvimento web, na Formação Full Stack da
+            Digital College, cursada com bolsa integral do Instituto Euvaldo Lodi (IEL) pelo programa Geração Tech.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="section" id="habilidades">
+      <div class="section-heading">
+        <span class="section-icon" aria-hidden="true">✦</span>
+        <div>
+          <p class="eyebrow">O que eu uso no dia a dia</p>
+          <h2>Habilidades técnicas</h2>
+        </div>
+      </div>
+      <div class="skills" id="skill-list"></div>
+    </section>
+
+    <section class="section" id="projetos">
+      <div class="section-heading split-heading">
+        <div class="heading-with-icon">
+          <span class="section-icon" aria-hidden="true">▦</span>
+          <div>
+            <p class="eyebrow">Trabalhos selecionados</p>
+            <h2>Projetos</h2>
+          </div>
+        </div>
+        <p class="section-note">Alguns projetos que construí ainda não foram colocados aqui.</p>
+      </div>
+      <div class="project-grid" id="project-list" aria-live="polite"></div>
+    </section>
+
+    <section class="section" id="formacao">
+      <div class="section-heading">
+        <span class="section-icon" aria-hidden="true">◇</span>
+        <div>
+          <p class="eyebrow">Minha trajetória acadêmica</p>
+          <h2>Formação</h2>
+        </div>
+      </div>
+      <div class="timeline" id="experience-list"></div>
+    </section>
+
+    <section class="section contact-section" id="contato">
+      <div class="contact-card">
+        <div>
+          <span class="section-icon contact-icon" aria-hidden="true">✉</span>
+          <p class="eyebrow">Vamos conversar?</p>
+          <h2>Tem uma ideia em mente?</h2>
+          <p>Estou disponível para novos projetos, oportunidades e boas conversas sobre desenvolvimento web, dados e
+            IA.</p>
+          <div class="contact-links">
+            <a data-linkedin href="#" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+            <a data-phone-link href="#">(86) 99570-5825</a>
+          </div>
+        </div>
+        <div class="contact-actions">
+          <a class="button button-primary" data-email-link href="mailto:josericardo.barras18@gmail.com">Enviar um
+            e-mail</a>
+          <button class="text-button" id="copy-email" type="button" data-email="josericardo.barras18@gmail.com">
+            Copiar e-mail
+          </button>
+          <p class="copy-feedback" id="copy-feedback" role="status"></p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>© <span id="year"></span> <span data-name>José Ricardo Teixeira</span></p>
+      <a href="#inicio">Voltar ao topo ↑</a>
+    </footer>
+  </main>
+</body>
+
+</html>
